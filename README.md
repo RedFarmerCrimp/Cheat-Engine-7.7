@@ -39,24 +39,24 @@ Cheat Engine is a **versatile development tool** that allows you to modify singl
 - **Value Type Detection** – Automatically detects integers, floats, strings, and pointers
 
 ### **🔍 Debugging & Reverse Engineering**
-- **Built-in Debugger** – Step through assembly code, set breakpoints, and analyze execution
-- **Disassembler** – View x86/x64 assembly instructions with color-coded syntax
-- **Assembler** – Patch instructions directly in memory
-- **Memory Viewer** – Inspect raw memory contents with hex and ASCII views
+- **Built-in Debugger** – Step through assembly code, set breakpoints, and analyze execution.
+- **Disassembler** – View x86/x64 assembly instructions with color-coded syntax.
+- **Assembler** – Patch instructions directly in memory.
+- **Memory Viewer** – Inspect raw memory contents with hex and ASCII views.
 
 ### **🛡️ System Security & Analysis**
-- **Memory Inspection** – Monitor process memory for suspicious modifications
-- **Backdoor Detection** – Identify hidden memory injections and DLL hijacks
+- **Memory Inspection** – Monitor process memory for suspicious modifications.
+- **Backdoor Detection** – Identify hidden memory injections and DLL hijacks.
 - **Anti-Cheat Evasion** – Techniques to bypass certain memory protections (use responsibly)
 
 ### **🎨 3D & Graphics Manipulation**
-- **Direct3D/OpenGL Hooking** – Modify shaders, textures, and rendering pipelines
+- **Direct3D/OpenGL Hooking** – Modify shaders, textures, and rendering pipelines.
 - **ESP & Visual Hacks** – Add custom overlays for games (requires scripting knowledge)
 
 ### **📜 Scripting & Automation**
-- **Lua Scripting** – Create custom tools, automate tasks, and share scripts with the community
+- **Lua Scripting** – Create custom tools, automate tasks, and share scripts with the community.
 - **Preloaded Scripts** – Includes useful scripts for common tasks (e.g., auto-clickers, value freezing)
-- **Script Repository** – Download and install community-made scripts directly in Cheat Engine
+- **Script Repository** – Download and install community-made scripts directly in Cheat Engine.
 
 ---
 
