@@ -47,15 +47,15 @@ Cheat Engine is a **versatile development tool** that allows you to modify singl
 ### **🛡️ System Security & Analysis**
 - **Memory Inspection** – Monitor process memory for suspicious modifications.
 - **Backdoor Detection** – Identify hidden memory injections and DLL hijacks.
-- **Anti-Cheat Evasion** – Techniques to bypass certain memory protections (use responsibly)
+- **Anti-Cheat Evasion** – Techniques to bypass certain memory protections (use responsibly).
 
 ### **🎨 3D & Graphics Manipulation**
 - **Direct3D/OpenGL Hooking** – Modify shaders, textures, and rendering pipelines.
-- **ESP & Visual Hacks** – Add custom overlays for games (requires scripting knowledge)
+- **ESP & Visual Hacks** – Add custom overlays for games (requires scripting knowledge).
 
 ### **📜 Scripting & Automation**
 - **Lua Scripting** – Create custom tools, automate tasks, and share scripts with the community.
-- **Preloaded Scripts** – Includes useful scripts for common tasks (e.g., auto-clickers, value freezing)
+- **Preloaded Scripts** – Includes useful scripts for common tasks (e.g., auto-clickers, value freezing).
 - **Script Repository** – Download and install community-made scripts directly in Cheat Engine.
 
 ---
@@ -63,8 +63,8 @@ Cheat Engine is a **versatile development tool** that allows you to modify singl
 ## 📥 **How to Install**
 
 ### **Windows**
-1. Download the latest  version (open Releases and download zip archive)
-2. Run the installer as Administrator
-3. Follow the on-screen instructions
+1. Download the latest  version (open Releases and download zip archive).
+2. Run the installer as Administrator.
+3. Follow the on-screen instructions.
 
 > Password for the archive is 123123
